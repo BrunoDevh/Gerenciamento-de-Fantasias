@@ -1,0 +1,4 @@
+Woody | Longo | M | 1000
+Homem de Ferro | Longo | G | 10000
+Thor | Longo | P | 10000
+Homem Aranha | Longo | M | 1000
