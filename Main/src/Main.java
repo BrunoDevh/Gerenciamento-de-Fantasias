@@ -62,5 +62,6 @@ public class Main {
         for (Personagem p : listaPersonagens) {
             System.out.println(p);
         }
+        System.out.println("========================");
     }
 }
